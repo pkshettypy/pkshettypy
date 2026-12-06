@@ -38,8 +38,8 @@ I'm an independent AI engineer and solo founder with 8+ years of software engine
 
 ## 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pkshettypy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pkshettypy&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Languages" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=pkshettypy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
