@@ -34,7 +34,7 @@ I'm an independent AI engineer and solo founder with 8+ years of software engine
 🔹 **[Spotplans](https://spotplans.com/)**: full-stack AI travel planner on Vercel + Render + Supabase.<br>
 🔹 **[KhetChalo](https://khetchalo.com/)**: Next.js + Supabase platform for new farmers, with Google sign-in.<br>
 🔹 **Swing Scout**: Telegram bot that spots swing-trade setups in the Indian stock market.<br>
-🔹 **[IT Command Center](https://github.com/pkshettypy/it-command-center)**: an open project on my GitHub.
+🔹 **[Device Check](https://github.com/pkshettypy/it-command-center)** [![PyPI](https://img.shields.io/pypi/v/device-check-app?label=PyPI&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/device-check-app/): finds outdated and vulnerable software on macOS, Windows and Ubuntu, ranks what to fix first, and upgrades only after you approve. Install with `pipx install device-check-app`.
 
 ## 📊 GitHub Stats
 <div align="center">
