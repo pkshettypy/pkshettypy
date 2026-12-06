@@ -40,7 +40,7 @@ I'm an independent AI engineer and solo founder with 8+ years of software engine
 <div align="center">
   <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
   <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Languages" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pkshettypy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Contributions" />
 </div>
 
 ## 🤝 Let's Connect
